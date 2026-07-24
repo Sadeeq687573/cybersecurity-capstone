@@ -1,13 +1,14 @@
-🛡️ Abubakar Yusuf | Cybersecurity Portfolio
+# 🛡️ Abubakar Yusuf | Cybersecurity Portfolio
 
-About Me
+## About Me
 
 Welcome to my cybersecurity portfolio. I am a Cybersecurity Analyst and Ethical Hacking graduate with practical experience gained through the Cisco Networking Academy (NetAcad) Ethical Hacking programme and the TechCrush Cybersecurity Programme.
 
 This repository contains capstone projects demonstrating practical offensive and defensive cybersecurity skills, vulnerability assessment, penetration testing, network security, incident analysis, and professional security reporting.
 
+---
 
- Technical Skills
+## Technical Skills
 
 - Penetration Testing
 - Vulnerability Assessment
@@ -19,8 +20,9 @@ This repository contains capstone projects demonstrating practical offensive and
 - Risk Assessment
 - Security Documentation
 
+---
 
- Tools & Technologies
+## Tools & Technologies
 
 - Kali Linux
 - Nmap
@@ -33,12 +35,13 @@ This repository contains capstone projects demonstrating practical offensive and
 - SMBClient
 - Git & GitHub
 
+---
 
- Featured Capstone Projects
+# Featured Capstone Projects
 
- 🔴 Cisco Networking Academy Ethical Hacking Capstone
+## 🔴 Cisco Networking Academy Ethical Hacking Capstone
 
- Highlights
+### Highlights
 
 - External Penetration Testing
 - Network Reconnaissance
@@ -51,10 +54,11 @@ This repository contains capstone projects demonstrating practical offensive and
 - Security Recommendations
 - Professional Penetration Testing Report
 
+---
 
- 🔵 TechCrush Cybersecurity Capstone
+## 🔵 TechCrush Cybersecurity Capstone
 
- Highlights
+### Highlights
 
 - Cybersecurity Risk Assessment
 - Security Analysis
@@ -65,8 +69,10 @@ This repository contains capstone projects demonstrating practical offensive and
 - Technical Documentation
 - Security Recommendations
 - Defensive Security Practices
-  
- Skills Demonstrated
+
+---
+
+## Skills Demonstrated
 
 ✔ Penetration Testing
 
@@ -86,8 +92,9 @@ This repository contains capstone projects demonstrating practical offensive and
 
 ✔ Defensive Security
 
+---
 
- Repository Contents
+## Repository Contents
 
 📂 Cisco NetAcad Capstone Report
 
@@ -99,8 +106,9 @@ This repository contains capstone projects demonstrating practical offensive and
 
 📂 Evidence & Reports
 
+---
 
- Learning Outcomes
+## Learning Outcomes
 
 Through these projects, I strengthened my ability to:
 
@@ -111,22 +119,25 @@ Through these projects, I strengthened my ability to:
 - Produce professional cybersecurity reports
 - Recommend practical remediation strategies
 
+---
 
-  Certifications
+## Certifications
 
 - Cisco Networking Academy – Ethical Hacking
 - TechCrush Cybersecurity Programme
 - Google Cybersecurity Professional Certificate
 
+---
 
-  Disclaimer
+## Disclaimer
 
 All activities documented in this repository were performed in authorised laboratory or training environments for educational purposes only. No unauthorised systems were targeted.
 
+---
 
-Connect With Me
+## Connect With Me
 
-Abubakar Yusuf
+**Abubakar Yusuf**
 
 🔗 LinkedIn:
 https://www.linkedin.com/in/abubakar-yusuf-08b14b347
